@@ -204,5 +204,5 @@ Tiers: `apify` = Apify-maintained (always prefer), `community` = community-maint
 | apify/e-commerce-scraping-tool | apify | product data enrichment |
 | vdrmota/contact-info-scraper | community | contact extraction |
 | datagleaner/company-domain-finder | community | company names -> domains |
-| datagleaner/contact-details | community | emails, phones, contact forms from company websites |
+| datagleaner/website-contact-details-scraper | community | emails, phones, contact forms from company websites |
 | code_crafter/leads-finder | community | B2B leads |

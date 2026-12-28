@@ -26,7 +26,7 @@ Step 2: `socialProfiles`, `linkedinCompanyUrl`, `facebookUrl`
 ### Pipeline
 1. **Resolve names to domains** -> `datagleaner/company-domain-finder`
    - Key input: company names list
-2. **Extract contact info** -> `datagleaner/contact-details` (or `vdrmota/contact-info-scraper`)
+2. **Extract contact info** -> `datagleaner/website-contact-details-scraper` (or `vdrmota/contact-info-scraper`)
    - Pipe: found domains -> `startUrls`
 
 ### Gotcha
